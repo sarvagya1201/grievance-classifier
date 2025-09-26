@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Army Grievance AI — Demo</title>
+</head>
+<body>
+  <h1>Army Grievance AI — Demo</h1>
+  <form method="post" action="/predict">
+    <label for="complaint">Enter complaint / email text:</label><br>
+    <textarea id="complaint" name="complaint" rows="6" cols="80">I have not received my salary this month</textarea><br><br>
+    <button type="submit">Analyze</button>
+  </form>
+
+  <hr>
+  <p>Or test via JSON POST (Postman/cURL): <code>/predict</code> (Content-Type: application/json)</p>
+</body>
+</html>
